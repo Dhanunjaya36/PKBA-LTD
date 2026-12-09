@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PKBA LTD | Premium Residential Building Construction in Luton</title>
+    <meta name="description" content="PKBA LTD offers bespoke residential building construction, engineering planning, house extensions, and renovations in Luton, United Kingdom. Company No. 17594215.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- AOS (Animate On Scroll) Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        charcoal: '#17191C',
+                        darkgrey: '#292D32',
+                        gold: '#C6A15B',
+                        goldlight: '#DFC081',
+                        amberaccent: '#D97724',
+                        slateaccent: '#1E3A5F',
+                        lightgrey: '#F4F5F6',
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    backgroundImage: {
+                        'gold-gradient': 'linear-gradient(135deg, #C6A15B 0%, #E2C27D 50%, #B08A42 100%)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #17191C; }
+        ::-webkit-scrollbar-thumb { background: #C6A15B; border-radius: 4px; }
+
+        /* Hero Slideshow Smooth Fade & Ken Burns Zoom */
+        .hero-slide {
+            transition: opacity 1.1s ease-in-out, transform 6s ease-out;
+            transform: scale(1.05);
+        }
+        .hero-slide.active {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        /* Crisp text legibility over pure photography without colored overlays */
+        .hero-text-shadow {
+            text-shadow: 0 3px 18px rgba(0, 0, 0, 0.85), 0 1px 4px rgba(0, 0, 0, 0.9);
+        }
+
+        /* Respect Reduced Motion Accessibility */
+        @media (prefers-reduced-motion: reduce) {
+            .hero-slide { transition: none !important; transform: none !important; }
+            * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+        }
+
+        /* Glassmorphism Utilities */
+        .glass-dark {
+            background: rgba(23, 25, 28, 0.82);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        /* Typing Dots Animation for Chatbot */
+        .typing-dot {
+            animation: typingBounce 1.4s infinite ease-in-out both;
+        }
+        .typing-dot:nth-child(1) { animation-delay: -0.32s; }
+        .typing-dot:nth-child(2) { animation-delay: -0.16s; }
+        @keyframes typingBounce {
+            0%, 80%, 100% { transform: scale(0); }
+            40% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body class="font-sans bg-lightgrey text-charcoal antialiased selection:bg-gold selection:text-charcoal overflow-x-hidden">
+
+    <!-- STICKY NAVBAR WITH YOUR LOGO -->
+    <header id="navbar" class="fixed w-full top-0 z-50 transition-all duration-300 bg-charcoal border-b border-white/10 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-20">
+            <!-- Brand Logo (Uses logo.jpeg) -->
+            <a href="#home" class="flex items-center gap-3 group">
+                <img src="logo.jpeg" alt="PKBA LTD Logo" class="h-14 w-auto object-contain rounded transition-transform duration-300 group-hover:scale-105">
+                <div class="hidden sm:flex flex-col border-l border-white/15 pl-3">
+                    <span class="text-lg font-serif font-bold tracking-wider text-white leading-none">
+                        PKBA <span class="text-gold">LTD</span>
+                    </span>
+                    <span class="text-[10px] uppercase tracking-[0.22em] text-gray-400 mt-1">Residential Construction</span>
+                </div>
+            </a>
+            
+            <!-- Desktop Top Navigation (Includes Engineering & Reviews) -->
+            <nav class="hidden xl:flex gap-6 items-center">
+                <a href="#home" class="text-sm font-medium tracking-wider hover:text-gold transition-colors">Home</a>
+                <a href="#about" class="text-sm font-medium tracking-wider hover:text-gold transition-colors">About Us</a>
+                <a href="#engineering" class="text-sm font-medium tracking-wider hover:text-gold transition-colors">Engineering</a>
+                <a href="#services" class="text-sm font-medium tracking-wider hover:text-gold transition-colors">Services</a>
+                <a href="#projects" class="text-sm font-medium tracking-wider hover:text-gold transition-colors">Projects</a>
+                <a href="#reviews" class="text-sm font-medium tracking-wider hover:text-gold transition-colors">Reviews</a>
+                <a href="#contact" class="text-sm font-medium tracking-wider hover:text-gold transition-colors">Contact</a>
+                <a href="#quote" class="bg-gold-gradient text-charcoal px-5 py-2.5 rounded-sm font-bold text-xs uppercase tracking-widest shadow-lg shadow-gold/20 hover:brightness-110 transition-all">
+                    Request a Quote
+                </a>
+            </nav>
+
+            <!-- Mobile Hamburger Button -->
+            <button id="mobile-menu-btn" aria-label="Toggle Menu" class="xl:hidden text-white hover:text-gold text-2xl p-2 transition-colors">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-menu" class="hidden xl:hidden bg-charcoal border-t border-white/10 px-6 py-6 space-y-4">
+            <a href="#home" class="mobile-link block text-base font-medium py-1 hover:text-gold">Home</a>
+            <a href="#about" class="mobile-link block text-base font-medium py-1 hover:text-gold">About Us</a>
+            <a href="#engineering" class="mobile-link block text-base font-medium py-1 hover:text-gold">Engineering Discussion</a>
+            <a href="#services" class="mobile-link block text-base font-medium py-1 hover:text-gold">Services</a>
+            <a href="#projects" class="mobile-link block text-base font-medium py-1 hover:text-gold">Projects</a>
+            <a href="#reviews" class="mobile-link block text-base font-medium py-1 hover:text-gold">Reviews</a>
+            <a href="#contact" class="mobile-link block text-base font-medium py-1 hover:text-gold">Contact</a>
+            <div class="pt-3 border-t border-white/10 flex flex-col gap-3">
+                <a href="#quote" class="mobile-link block w-full text-center bg-gold-gradient text-charcoal py-3.5 rounded-sm font-bold uppercase tracking-wider text-sm">Request a Free Quote</a>
+                <a href="tel:+447587293676" class="block w-full text-center border border-white/30 text-white py-3 rounded-sm font-semibold text-sm">
+                    <i class="fas fa-phone-alt text-gold mr-2"></i> +44 7587 293676
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HOMEPAGE HERO SLIDESHOW: ONLY IMAGES + ONLY TEXT ON TOP (NO COLOR OVERLAYS) -->
+    <section id="home" class="relative h-[92vh] min-h-[620px] w-full overflow-hidden mt-20 bg-charcoal" aria-label="Featured Construction Showcase">
+        <!-- Pure Image Slides Container (No Color Tint Layer) -->
+        <div id="slider" class="absolute inset-0"></div>
+
+        <!-- Hero Text Only on Top of Image -->
+        <div class="relative z-10 h-full flex flex-col justify-center items-center text-center px-4 sm:px-8 max-w-5xl mx-auto">
+            <p class="text-gold text-xs sm:text-sm font-bold uppercase tracking-[0.28em] mb-4 hero-text-shadow">
+                Luton Residential Building Specialists
+            </p>
+
+            <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-serif font-bold text-white uppercase tracking-wide mb-6 leading-[1.12] hero-text-shadow">
+                Building Your Vision.<br />
+                Creating Your Future.
+            </h1>
+
+            <p class="text-base sm:text-lg md:text-xl text-white max-w-2xl mb-10 font-medium leading-relaxed hero-text-shadow">
+                Professional residential building solutions with a commitment to quality, attention to detail and outstanding workmanship.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto justify-center">
+                <a href="#quote" class="bg-gold-gradient text-charcoal px-8 py-4 rounded-sm font-bold uppercase tracking-widest text-sm shadow-2xl hover:scale-[1.02] transition-all flex items-center justify-center gap-2">
+                    <span>Request a Free Quote</span>
+                    <i class="fas fa-arrow-right text-xs"></i>
+                </a>
+                <a href="tel:+447587293676" class="bg-charcoal/70 border-2 border-white text-white px-8 py-4 rounded-sm font-bold uppercase tracking-widest text-sm hover:bg-white hover:text-charcoal transition-all flex items-center justify-center gap-2">
+                    <i class="fas fa-phone-alt text-gold"></i>
+                    <span>Call Our Team</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Previous / Next Navigation Arrows -->
+        <button onclick="prevSlide()" aria-label="Previous Slide" class="hidden sm:flex absolute left-6 top-1/2 -translate-y-1/2 z-20 w-12 h-12 rounded-full bg-charcoal/60 border border-white/40 text-white hover:bg-gold hover:text-charcoal items-center justify-center transition-all">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button onclick="nextSlide()" aria-label="Next Slide" class="hidden sm:flex absolute right-6 top-1/2 -translate-y-1/2 z-20 w-12 h-12 rounded-full bg-charcoal/60 border border-white/40 text-white hover:bg-gold hover:text-charcoal items-center justify-center transition-all">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+
+        <!-- Slide Indicator Dots & Caption -->
+        <div class="absolute bottom-8 left-0 right-0 z-20 px-6 max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p id="slideCaption" class="text-xs uppercase tracking-[0.22em] text-white font-bold hero-text-shadow">
+                01 / 05 — Luxury Modern Residential Exterior
+            </p>
+            <div id="slideDots" class="flex items-center gap-2.5"></div>
+        </div>
+    </section>
+
+    <!-- COMPANY TRUST BAR (Factual Registered Details Only) -->
+    <div class="bg-charcoal border-y border-white/10 text-white py-6 px-4">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-3">
+                <div class="w-10 h-10 rounded-lg bg-gold/15 text-gold flex items-center justify-center text-lg"><i class="fas fa-building"></i></div>
+                <div>
+                    <p class="text-xs text-gray-400 uppercase tracking-wider">Registered Company</p>
+                    <p class="text-sm font-semibold">PKBA LTD (No. 17594215)</p>
+                </div>
+            </div>
+            <div class="flex items-center justify-center sm:justify-start gap-3">
+                <div class="w-10 h-10 rounded-lg bg-amberaccent/20 text-amberaccent flex items-center justify-center text-lg"><i class="fas fa-hard-hat"></i></div>
+                <div>
+                    <p class="text-xs text-gray-400 uppercase tracking-wider">Primary Sector</p>
+                    <p class="text-sm font-semibold">Domestic Building Construction</p>
+                </div>
+            </div>
+            <div class="flex items-center justify-center sm:justify-start gap-3">
+                <div class="w-10 h-10 rounded-lg bg-emerald-500/15 text-emerald-400 flex items-center justify-center text-lg"><i class="fas fa-map-pin"></i></div>
+                <div>
+                    <p class="text-xs text-gray-400 uppercase tracking-wider">Base Location</p>
+                    <p class="text-sm font-semibold">Luton, United Kingdom</p>
+                </div>
+            </div>
+            <div class="flex items-center justify-center sm:justify-start gap-3">
+                <div class="w-10 h-10 rounded-lg bg-sky-500/15 text-sky-400 flex items-center justify-center text-lg"><i class="fas fa-file-signature"></i></div>
+                <div>
+                    <p class="text-xs text-gray-400 uppercase tracking-wider">Consultations</p>
+                    <p class="text-sm font-semibold">Free No-Obligation Quotes</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT US SECTION -->
+    <section id="about" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-6 space-y-6" data-aos="fade-right">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-amberaccent">About PKBA LTD</span>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-charcoal leading-tight">
+                    Craftsmanship Built on Precision &amp; Trust
+                </h2>
+                <p class="text-base sm:text-lg text-darkgrey leading-relaxed">
+                    PKBA LTD is an active UK private limited company dedicated to the construction of domestic buildings (SIC 41202). Operating from Luton, United Kingdom, we focus on delivering structured, reliable, and high-standard residential building solutions tailored to homeowners.
+                </p>
+                <p class="text-base text-darkgrey/90 leading-relaxed">
+                    Every project begins with careful planning, clear communication, and respect for your property—ensuring the finished living space reflects enduring quality and thoughtful detail.
+                </p>
+                <div class="pt-4 flex flex-wrap gap-4">
+                    <a href="#engineering" class="bg-charcoal text-white px-7 py-3.5 rounded-sm text-xs font-bold uppercase tracking-widest hover:bg-gold hover:text-charcoal transition-colors">
+                        Engineering Approach
+                    </a>
+                    <a href="#contact" class="border border-charcoal text-charcoal px-7 py-3.5 rounded-sm text-xs font-bold uppercase tracking-widest hover:bg-charcoal hover:text-white transition-colors">
+                        Speak With Us
+                    </a>
+                </div>
+            </div>
+
+            <!-- 3 Colorful Value Cards -->
+            <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-6" data-aos="fade-left">
+                <div class="bg-white p-7 rounded-xl shadow-md border-t-4 border-gold hover:-translate-y-1 transition-transform">
+                    <div class="w-12 h-12 rounded-lg bg-gold/15 text-gold flex items-center justify-center text-xl mb-4">
+                        <i class="fas fa-compass-drafting"></i>
+                    </div>
+                    <h3 class="font-serif font-bold text-xl text-charcoal mb-2">Our Mission</h3>
+                    <p class="text-sm text-darkgrey leading-relaxed">To deliver dependable residential building work that blends durable British standards with clean modern design.</p>
+                </div>
+
+                <div class="bg-white p-7 rounded-xl shadow-md border-t-4 border-amberaccent hover:-translate-y-1 transition-transform">
+                    <div class="w-12 h-12 rounded-lg bg-amberaccent/15 text-amberaccent flex items-center justify-center text-xl mb-4">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="font-serif font-bold text-xl text-charcoal mb-2">Quality First</h3>
+                    <p class="text-sm text-darkgrey leading-relaxed">Strict attention to structural integrity, clean finishes, and carefully sourced building materials.</p>
+                </div>
+
+                <div class="bg-white p-7 rounded-xl shadow-md border-t-4 border-slateaccent hover:-translate-y-1 transition-transform sm:col-span-2">
+                    <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+                        <div class="w-12 h-12 shrink-0 rounded-lg bg-slateaccent/15 text-slateaccent flex items-center justify-center text-xl">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-serif font-bold text-xl text-charcoal mb-1">Customer-Focused Transparency</h3>
+                            <p class="text-sm text-darkgrey leading-relaxed">Clear timelines, honest project updates, and direct communication from initial consultation through final handover.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW SECTION: ENGINEERING DISCUSSION & TECHNICAL PLANNING (Uses images (1).jpg, images (2).jpg, images (4).jpg, images.jpg) -->
+    <section id="engineering" class="py-24 px-4 sm:px-6 lg:px-8 bg-white border-y border-gray-200">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-amberaccent">Technical Precision &amp; Site Coordination</span>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold text-charcoal mt-2 mb-4">
+                    Engineering Discussion &amp; Site Planning
+                </h2>
+                <p class="text-darkgrey text-base leading-relaxed">
+                    Successful residential construction starts long before the first brick is laid. Through structured engineering discussions, blueprint evaluations, and on-site technical assessments, we align structural safety, buildability, and architectural design.
+                </p>
+            </div>
+
+            <!-- Feature Grid Using Uploaded Engineering Photos -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <!-- Card 1: Blueprint & Timber/Structural Framing Coordination (images (4).jpg) -->
+                <div class="bg-lightgrey rounded-2xl overflow-hidden shadow-md border border-gray-200 flex flex-col" data-aos="fade-up">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="images (4).jpg" alt="Engineering team reviewing residential building blueprints on site" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 bg-charcoal text-gold text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">
+                            01 • Blueprint &amp; Structural Review
+                        </span>
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-serif font-bold text-2xl text-charcoal mb-3">Architectural Plan &amp; Structural Discussion</h3>
+                            <p class="text-sm text-darkgrey leading-relaxed mb-4">
+                                Before work commences, technical drawings, load-bearing layouts, and framing specifications are reviewed line by line. Detailed blueprint discussions prevent costly site delays and ensure every structural dimension matches the homeowner's vision.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-gray-200 flex items-center justify-between text-xs font-semibold text-slateaccent">
+                            <span><i class="fas fa-drafting-compass text-gold mr-2"></i>Drawing Verification</span>
+                            <span><i class="fas fa-check-circle text-emerald-600 mr-1"></i>Pre-Build Alignment</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Site Management & Technical Consultation (images.jpg) -->
+                <div class="bg-lightgrey rounded-2xl overflow-hidden shadow-md border border-gray-200 flex flex-col" data-aos="fade-up" data-aos-delay="100">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="images.jpg" alt="Site engineers discussing residential construction plans and schedules" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 bg-charcoal text-amberaccent text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">
+                            02 • Collaborative Site Engineering
+                        </span>
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-serif font-bold text-2xl text-charcoal mb-3">On-Site Technical Coordination &amp; Workflow</h3>
+                            <p class="text-sm text-darkgrey leading-relaxed mb-4">
+                                Ongoing engineering discussions between site supervisors, structural specialists, and trades keep materials, tolerances, and build stages synchronised—maintaining safe working conditions and consistent build quality at every milestone.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-gray-200 flex items-center justify-between text-xs font-semibold text-slateaccent">
+                            <span><i class="fas fa-users-cog text-amberaccent mr-2"></i>Trade Coordination</span>
+                            <span><i class="fas fa-shield-alt text-emerald-600 mr-1"></i>UK Site Safety Focus</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Land Surveying & Ground Level Setting (images (2).jpg) -->
+                <div class="bg-lightgrey rounded-2xl overflow-hidden shadow-md border border-gray-200 flex flex-col" data-aos="fade-up">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="images (2).jpg" alt="Civil and site engineers conducting optical level surveying" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 bg-charcoal text-sky-300 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">
+                            03 • Groundwork &amp; Level Surveying
+                        </span>
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-serif font-bold text-2xl text-charcoal mb-3">Site Surveying, Levels &amp; Foundation Accuracy</h3>
+                            <p class="text-sm text-darkgrey leading-relaxed mb-4">
+                                Accurate site measurements, boundary checks, and optical level surveys establish true datum lines for foundations, drainage falls, and brickwork—ensuring structural stability from the ground up.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-gray-200 flex items-center justify-between text-xs font-semibold text-slateaccent">
+                            <span><i class="fas fa-ruler-combined text-sky-600 mr-2"></i>Precision Setting-Out</span>
+                            <span><i class="fas fa-layer-group text-emerald-600 mr-1"></i>Foundation Integrity</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: Structural Supervision & Quality Inspection (images (1).jpg) -->
+                <div class="bg-lightgrey rounded-2xl overflow-hidden shadow-md border border-gray-200 flex flex-col" data-aos="fade-up" data-aos-delay="100">
+                    <div class="relative h-72 overflow-hidden">
+                        <img src="images (1).jpg" alt="Construction engineers inspecting structural framework at sunset" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        <span class="absolute top-4 left-4 bg-charcoal text-gold text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">
+                            04 • Structural Progress Inspection
+                        </span>
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-serif font-bold text-2xl text-charcoal mb-3">Stage-by-Stage Engineering Oversight</h3>
+                            <p class="text-sm text-darkgrey leading-relaxed mb-4">
+                                From reinforced foundations and structural steelwork to roof framing and weatherproofing, regular site walk-throughs verify that every phase meets building specification before moving to interior fit-out.
+                            </p>
+                        </div>
+                        <div class="pt-4 border-t border-gray-200 flex items-center justify-between text-xs font-semibold text-slateaccent">
+                            <span><i class="fas fa-clipboard-check text-gold mr-2"></i>Milestone Quality Checks</span>
+                            <span><i class="fas fa-home text-emerald-600 mr-1"></i>Enduring Domestic Builds</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="bg-charcoal text-white py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-gold">What We Build</span>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold mt-2 mb-4">Residential Building Services</h2>
+                <p class="text-gray-300 text-sm sm:text-base">
+                    Registered for the construction of domestic buildings (SIC 41202). Contact our team to discuss your specific residential project requirements.
+                </p>
+            </div>
+
+            <!-- Core Focus -->
+            <div class="mb-6 flex items-center gap-3">
+                <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-xs font-semibold uppercase tracking-wider">
+                    Core Registered Activity
+                </span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-14">
+                <div class="glass-dark p-8 rounded-xl hover:border-gold/60 transition-all group" data-aos="fade-up">
+                    <div class="flex justify-between items-start mb-5">
+                        <div class="w-14 h-14 rounded-xl bg-gold-gradient text-charcoal flex items-center justify-center text-2xl shadow-lg">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <span class="text-xs uppercase tracking-widest text-gold font-semibold">SIC 41202</span>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold mb-3 group-hover:text-gold transition-colors">New Residential Building Construction</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                        Complete domestic building construction managed with precision—from groundwork and structural shell to weatherproofing and final interior completion.
+                    </p>
+                    <a href="#quote" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-gold hover:text-white transition-colors">
+                        Enquire About New Builds <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="glass-dark p-8 rounded-xl hover:border-amberaccent/60 transition-all group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex justify-between items-start mb-5">
+                        <div class="w-14 h-14 rounded-xl bg-amberaccent text-white flex items-center justify-center text-2xl shadow-lg">
+                            <i class="fas fa-expand-arrows-alt"></i>
+                        </div>
+                        <span class="text-xs uppercase tracking-widest text-amberaccent font-semibold">Domestic Works</span>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold mb-3 group-hover:text-amberaccent transition-colors">House Extensions &amp; Structural Additions</h3>
+                    <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                        Single-storey and multi-storey rear or side extensions designed to integrate seamlessly with your existing home while expanding usable living space.
+                    </p>
+                    <a href="#quote" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-amberaccent hover:text-white transition-colors">
+                        Enquire About Extensions <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Additional Residential Scopes (Subject to Consultation) -->
+            <div class="mb-6 flex items-center gap-3">
+                <span class="px-3 py-1 rounded-full bg-sky-500/20 text-sky-300 border border-sky-500/30 text-xs font-semibold uppercase tracking-wider">
+                    Additional Project Enquiries (Subject to Consultation)
+                </span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-6 rounded-xl bg-darkgrey/60 border border-white/10 hover:border-gold transition-colors" data-aos="fade-up">
+                    <i class="fas fa-hammer text-gold text-2xl mb-4"></i>
+                    <h4 class="text-lg font-bold mb-2">Home Renovations</h4>
+                    <p class="text-gray-400 text-xs leading-relaxed">Full-property modernisation and layout reconfiguration tailored to your household needs.</p>
+                </div>
+                <div class="p-6 rounded-xl bg-darkgrey/60 border border-white/10 hover:border-amberaccent transition-colors" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-paint-roller text-amberaccent text-2xl mb-4"></i>
+                    <h4 class="text-lg font-bold mb-2">Interior Refurbishment</h4>
+                    <p class="text-gray-400 text-xs leading-relaxed">Kitchen installations, living space upgrades, plastering, flooring, and high-spec interior finishes.</p>
+                </div>
+                <div class="p-6 rounded-xl bg-darkgrey/60 border border-white/10 hover:border-sky-400 transition-colors" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-layer-group text-sky-400 text-2xl mb-4"></i>
+                    <h4 class="text-lg font-bold mb-2">Property Improvements</h4>
+                    <p class="text-gray-400 text-xs leading-relaxed">Practical structural and aesthetic enhancements that add comfort and long-term utility.</p>
+                </div>
+                <div class="p-6 rounded-xl bg-darkgrey/60 border border-white/10 hover:border-emerald-400 transition-colors" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fas fa-tools text-emerald-400 text-2xl mb-4"></i>
+                    <h4 class="text-lg font-bold mb-2">General Building Work</h4>
+                    <p class="text-gray-400 text-xs leading-relaxed">Brickwork, masonry, structural alterations, and domestic building maintenance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS & BEFORE/AFTER SHOWCASE (Uses images (3).jpg, images (5).jpg, images (6).jpg, images (7).jpg, images (8).jpg) -->
+    <section id="projects" class="py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-10 gap-6">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-amberaccent">Design Inspiration &amp; Build Stages</span>
+                <h2 class="text-3xl sm:text-4xl font-serif font-bold text-charcoal mt-1">Project &amp; Transformation Showcase</h2>
+                <p class="text-xs text-darkgrey mt-2 bg-amber-100/90 text-amber-950 inline-block px-3.5 py-1.5 rounded-full font-medium">
+                    <i class="fas fa-info-circle mr-1"></i> Note: Representative architectural &amp; renovation sample imagery is shown below until genuine PKBA LTD project photographs are uploaded.
+                </p>
+            </div>
+
+            <!-- Interactive Category Filter Pills -->
+            <div class="flex flex-wrap gap-2" id="projectFilters">
+                <button onclick="filterProjects('all', this)" class="filter-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-charcoal text-gold transition-all">All</button>
+                <button onclick="filterProjects('extension', this)" class="filter-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-white text-charcoal hover:bg-gold transition-all">Extensions &amp; Structure</button>
+                <button onclick="filterProjects('renovation', this)" class="filter-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-white text-charcoal hover:bg-gold transition-all">Before &amp; After Renovations</button>
+                <button onclick="filterProjects('interior', this)" class="filter-btn px-4 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-white text-charcoal hover:bg-gold transition-all">Interiors &amp; Outdoor</button>
+            </div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="projectGrid">
+            <!-- Card 1: Structural Build Stage to Completed Masonry & Roof (images (3).jpg) -->
+            <div class="project-card group bg-white rounded-xl overflow-hidden shadow-md border border-gray-100 cursor-pointer" data-category="extension" onclick="openLightbox('images (3).jpg', 'Sample Concept: Structural Extension & Roof Construction', 'Illustrative stage-by-stage view showing timber roof framing, scaffolding, brickwork, and finished slate roof with glazed patio doors.')">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="images (3).jpg" alt="Sample residential house extension under construction and completed side view" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <span class="absolute top-3 left-3 bg-charcoal/85 text-gold text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Sample Imagery • Build Stages</span>
+                    <div class="absolute inset-0 bg-charcoal/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <span class="w-11 h-11 rounded-full bg-gold text-charcoal flex items-center justify-center"><i class="fas fa-expand"></i></span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h3 class="font-serif font-bold text-xl text-charcoal mb-2">Two-Storey Extension &amp; Roofing</h3>
+                    <p class="text-darkgrey text-sm">Illustrative structural progression from scaffolding and timber roof trusses to finished brickwork, render, and slate tiling.</p>
+                </div>
+            </div>
+
+            <!-- Card 2: Living Space Before & After Refurbishment (images (6).jpg) -->
+            <div class="project-card group bg-white rounded-xl overflow-hidden shadow-md border border-gray-100 cursor-pointer" data-category="renovation" onclick="openLightbox('images (6).jpg', 'Sample Concept: Living Room Before & After Renovation', 'Illustrative split-view showing bare plasterboard and subfloor transformation into a finished living area with recessed lighting and flooring.')">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="images (6).jpg" alt="Sample living room before and after renovation comparison" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <span class="absolute top-3 left-3 bg-charcoal/85 text-amberaccent text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Sample Imagery • Before &amp; After</span>
+                    <div class="absolute inset-0 bg-charcoal/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <span class="w-11 h-11 rounded-full bg-gold text-charcoal flex items-center justify-center"><i class="fas fa-expand"></i></span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h3 class="font-serif font-bold text-xl text-charcoal mb-2">Full Living Space Refurbishment</h3>
+                    <p class="text-darkgrey text-sm">Illustrative before-and-after transformation from raw plastering and wiring to warm lighting, feature walls, and timber flooring.</p>
+                </div>
+            </div>
+
+            <!-- Card 3: Bathroom Before & After Remodel (images (7).jpg) -->
+            <div class="project-card group bg-white rounded-xl overflow-hidden shadow-md border border-gray-100 cursor-pointer" data-category="renovation" onclick="openLightbox('images (7).jpg', 'Sample Concept: Bathroom Before & After Remodel', 'Illustrative transformation from a stripped-out room to a modern luxury bathroom with walk-in shower, freestanding tub, and LED ceiling coving.')">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="images (7).jpg" alt="Sample bathroom strip-out to modern luxury bathroom transformation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <span class="absolute top-3 left-3 bg-charcoal/85 text-amberaccent text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Sample Imagery • Before &amp; After</span>
+                    <div class="absolute inset-0 bg-charcoal/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <span class="w-11 h-11 rounded-full bg-gold text-charcoal flex items-center justify-center"><i class="fas fa-expand"></i></span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h3 class="font-serif font-bold text-xl text-charcoal mb-2">Luxury Bathroom Strip-Out &amp; Fit</h3>
+                    <p class="text-darkgrey text-sm">Illustrative complete room overhaul featuring large-format tiling, walk-in glass shower enclosure, and double vanity.</p>
+                </div>
+            </div>
+
+            <!-- Card 4: Crittall-Style Glazed Rear Living Room (images (5).jpg) -->
+            <div class="project-card group bg-white rounded-xl overflow-hidden shadow-md border border-gray-100 cursor-pointer" data-category="interior" onclick="openLightbox('images (5).jpg', 'Sample Concept: Glazed Rear Extension & Bespoke Joinery', 'Illustrative modern rear living room featuring black-framed architectural glazing overlooking the garden and custom built-in media cabinetry.')">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="images (5).jpg" alt="Sample modern living room with black steel-framed garden doors and built-in shelving" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <span class="absolute top-3 left-3 bg-charcoal/85 text-sky-300 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Sample Imagery • Interior Finish</span>
+                    <div class="absolute inset-0 bg-charcoal/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <span class="w-11 h-11 rounded-full bg-gold text-charcoal flex items-center justify-center"><i class="fas fa-expand"></i></span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h3 class="font-serif font-bold text-xl text-charcoal mb-2">Glazed Rear Living &amp; Bespoke Joinery</h3>
+                    <p class="text-darkgrey text-sm">Illustrative rear living extension combining floor-to-ceiling architectural garden glazing with custom-fitted shelving.</p>
+                </div>
+            </div>
+
+            <!-- Card 5: Rear Patio & Pergola Conversion (images (8).jpg) -->
+            <div class="project-card group bg-white rounded-xl overflow-hidden shadow-md border border-gray-100 cursor-pointer" data-category="interior" onclick="openLightbox('images (8).jpg', 'Sample Concept: Rear Patio & Outdoor Living Conversion', 'Illustrative before-and-after conversion of an underused covered carport/utility area into a bright outdoor dining and pergola space.')">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="images (8).jpg" alt="Sample covered patio before and after outdoor living renovation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <span class="absolute top-3 left-3 bg-charcoal/85 text-emerald-300 text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Sample Imagery • Property Upgrade</span>
+                    <div class="absolute inset-0 bg-charcoal/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <span class="w-11 h-11 rounded-full bg-gold text-charcoal flex items-center justify-center"><i class="fas fa-expand"></i></span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h3 class="font-serif font-bold text-xl text-charcoal mb-2">Rear Patio &amp; Pergola Transformation</h3>
+                    <p class="text-darkgrey text-sm">Illustrative exterior property improvement converting a dated covered utility space into a bright garden entertaining area.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightboxModal" class="hidden fixed inset-0 z-50 bg-charcoal/95 backdrop-blur-md flex items-center justify-center p-4" onclick="closeLightbox()">
+        <div class="max-w-4xl w-full bg-darkgrey rounded-2xl overflow-hidden border border-white/15 shadow-2xl" onclick="event.stopPropagation()">
+            <div class="relative bg-black flex justify-center">
+                <img id="lightboxImg" src="" alt="Enlarged sample project view" class="max-h-[70vh] w-auto object-contain">
+                <button onclick="closeLightbox()" aria-label="Close Lightbox" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-charcoal/80 text-white hover:bg-gold hover:text-charcoal flex items-center justify-center transition-colors">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="p-6 text-white">
+                <h3 id="lightboxTitle" class="font-serif text-2xl font-bold text-gold mb-2"></h3>
+                <p id="lightboxDesc" class="text-sm text-gray-300"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- NEW SECTION: CLIENT REVIEWS & VERIFIED FEEDBACK PORTAL (No Fabricated Testimonials) -->
+    <section id="reviews" class="py-24 px-4 sm:px-6 lg:px-8 bg-charcoal text-white border-t border-white/10">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-3xl mx-auto mb-14" data-aos="fade-up">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-gold">Client Feedback &amp; Transparency</span>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-serif font-bold mt-2 mb-4">Customer Reviews</h2>
+                <p class="text-gray-300 text-sm sm:text-base">
+                    At PKBA LTD, we publish only genuine, verified feedback from homeowners we have worked with. If we have completed residential building work for you, we welcome your honest review below.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                <!-- Left Column: Live Verified Reviews Feed -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div id="reviewsList" class="space-y-4">
+                        <div id="emptyReviewsPlaceholder" class="glass-dark p-8 rounded-2xl text-center space-y-3 border border-gold/25">
+                            <div class="w-14 h-14 rounded-full bg-gold/15 text-gold flex items-center justify-center text-2xl mx-auto">
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <h3 class="font-serif text-xl font-bold text-white">Verified Client Reviews Coming Soon</h3>
+                            <p class="text-sm text-gray-300 max-w-md mx-auto leading-relaxed">
+                                We never display fabricated or unverified testimonials. Genuine reviews from completed PKBA LTD residential projects in Luton will appear here once submitted and verified.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Leave a Verified Review Form -->
+                <div class="lg:col-span-5 bg-white text-charcoal rounded-2xl p-7 sm:p-8 shadow-xl">
+                    <h3 class="font-serif text-2xl font-bold mb-1">Leave a Project Review</h3>
+                    <p class="text-xs text-darkgrey mb-5">Worked with PKBA LTD? Share your experience with our team.</p>
+
+                    <form id="reviewForm" class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider mb-1.5">Your Rating *</label>
+                            <div class="flex gap-2 text-2xl text-gray-300" id="starSelector">
+                                <button type="button" data-star="1" class="star-btn hover:text-gold transition-colors"><i class="fas fa-star"></i></button>
+                                <button type="button" data-star="2" class="star-btn hover:text-gold transition-colors"><i class="fas fa-star"></i></button>
+                                <button type="button" data-star="3" class="star-btn hover:text-gold transition-colors"><i class="fas fa-star"></i></button>
+                                <button type="button" data-star="4" class="star-btn hover:text-gold transition-colors"><i class="fas fa-star"></i></button>
+                                <button type="button" data-star="5" class="star-btn hover:text-gold transition-colors"><i class="fas fa-star"></i></button>
+                            </div>
+                            <input type="hidden" id="ratingValue" value="5">
+                        </div>
+
+                        <div>
+                            <label for="reviewerName" class="block text-xs font-bold uppercase tracking-wider mb-1">Your Name *</label>
+                            <input id="reviewerName" type="text" required placeholder="e.g. Sarah T." class="w-full px-3.5 py-2.5 bg-lightgrey border border-gray-300 rounded-lg text-sm focus:outline-none focus:border-gold">
+                        </div>
+
+                        <div>
+                            <label for="reviewArea" class="block text-xs font-bold uppercase tracking-wider mb-1">Project Type / Area *</label>
+                            <input id="reviewArea" type="text" required placeholder="e.g. House Extension in Luton" class="w-full px-3.5 py-2.5 bg-lightgrey border border-gray-300 rounded-lg text-sm focus:outline-none focus:border-gold">
+                        </div>
+
+                        <div>
+                            <label for="reviewText" class="block text-xs font-bold uppercase tracking-wider mb-1">Your Feedback *</label>
+                            <textarea id="reviewText" required rows="3" placeholder="Tell others about the communication, workmanship, and experience..." class="w-full px-3.5 py-2.5 bg-lightgrey border border-gray-300 rounded-lg text-sm focus:outline-none focus:border-gold"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-gold-gradient text-charcoal py-3 rounded-lg font-bold uppercase tracking-widest text-xs shadow hover:brightness-105 transition-all">
+                            Submit Review
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REQUEST A QUOTE SECTION -->
+    <section id="quote" class="py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-lightgrey to-white">
+        <div class="max-w-4xl mx-auto bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden" data-aos="fade-up">
+            <div class="bg-charcoal text-white p-8 sm:p-10 text-center border-b-4 border-gold">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-gold">Start Your Project</span>
+                <h2 class="text-3xl sm:text-4xl font-serif font-bold mt-2 mb-2">Request a Free Quotation</h2>
+                <p class="text-gray-300 text-sm max-w-xl mx-auto">
+                    Complete the form below with your project requirements. Our team in Luton will review your enquiry and contact you promptly.
+                </p>
+            </div>
+
+            <form id="quoteForm" class="p-8 sm:p-10 space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="fullName" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">Full Name *</label>
+                        <input id="fullName" type="text" required placeholder="e.g. James Smith" class="w-full px-4 py-3 bg-lightgrey/60 border border-gray-300 rounded-lg focus:outline-none focus:border-gold focus:bg-white transition-colors">
+                    </div>
+                    <div>
+                        <label for="emailAddr" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">Email Address *</label>
+                        <input id="emailAddr" type="email" required placeholder="name@example.co.uk" class="w-full px-4 py-3 bg-lightgrey/60 border border-gray-300 rounded-lg focus:outline-none focus:border-gold focus:bg-white transition-colors">
+                    </div>
+                    <div>
+                        <label for="phoneNum" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">Telephone Number *</label>
+                        <input id="phoneNum" type="tel" required placeholder="+44 7XXX XXXXXX" class="w-full px-4 py-3 bg-lightgrey/60 border border-gray-300 rounded-lg focus:outline-none focus:border-gold focus:bg-white transition-colors">
+                    </div>
+                    <div>
+                        <label for="postcode" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">Project Postcode *</label>
+                        <input id="postcode" type="text" required placeholder="e.g. LU3" class="w-full px-4 py-3 bg-lightgrey/60 border border-gray-300 rounded-lg focus:outline-none focus:border-gold focus:bg-white transition-colors uppercase">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div>
+                        <label for="projectType" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">Project Type *</label>
+                        <select id="projectType" required class="w-full px-4 py-3 bg-lightgrey/60 border border-gray-300 rounded-lg focus:outline-none focus:border-gold focus:bg-white transition-colors">
+                            <option value="">Select type...</option>
+                            <option>New Residential Building Construction</option>
+                            <option>House Extension</option>
+                            <option>Home Renovation</option>
+                            <option>Interior Refurbishment</option>
+                            <option>Property Improvements</option>
+                            <option>General Building Work</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="budgetRange" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">Estimated Budget</label>
+                        <select id="budgetRange" class="w-full px-4 py-3 bg-lightgrey/60 border border-gray-300 rounded-lg focus:outline-none focus:border-gold focus:bg-white transition-colors">
+                            <option value="">Prefer not to say / Unsure</option>
+                            <option>Under £15,000</option>
+                            <option>£15,000 – £35,000</option>
+                            <option>£35,000 – £75,000</option>
+                            <option>£75,000 – £150,000</option>
+                            <option>£150,000+</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="startDate" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">Preferred Start Date</label>
+                        <input id="startDate" type="date" class="w-full px-4 py-3 bg-lightgrey/60 border border-gray-300 rounded-lg focus:outline-none focus:border-gold focus:bg-white transition-colors">
+                    </div>
+                </div>
+
+                <div>
+                    <label for="projectDesc" class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">Project Description *</label>
+                    <textarea id="projectDesc" required rows="4" placeholder="Tell us about your property, dimensions, architectural plans, or specific requirements..." class="w-full px-4 py-3 bg-lightgrey/60 border border-gray-300 rounded-lg focus:outline-none focus:border-gold focus:bg-white transition-colors"></textarea>
+                </div>
+
+                <!-- Optional Plans / Photo Upload -->
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-charcoal mb-2">Optional Architectural Plans / Site Photos</label>
+                    <label for="fileUpload" class="flex flex-col items-center justify-center w-full h-28 border-2 border-dashed border-gray-300 rounded-xl cursor-pointer bg-lightgrey/40 hover:bg-gold/10 hover:border-gold transition-colors">
+                        <div class="flex flex-col items-center justify-center pt-3 pb-3 text-center px-4">
+                            <i class="fas fa-cloud-upload-alt text-gold text-2xl mb-1"></i>
+                            <p id="fileNameDisplay" class="text-xs text-darkgrey"><span class="font-semibold">Click to upload</span> drawings or photos (PDF, JPG, PNG)</p>
+                        </div>
+                        <input id="fileUpload" type="file" accept=".pdf,.jpg,.jpeg,.png" class="hidden" onchange="updateFileName(this)">
+                    </label>
+                </div>
+
+                <div class="flex items-start gap-3 bg-lightgrey/70 p-4 rounded-lg">
+                    <input id="consentCheck" type="checkbox" required class="mt-1 accent-gold w-4 h-4">
+                    <label for="consentCheck" class="text-xs text-darkgrey leading-relaxed">
+                        I consent to PKBA LTD storing my contact details and contacting me by phone, email, or WhatsApp regarding this quotation enquiry in accordance with the Privacy Policy. *
+                    </label>
+                </div>
+
+                <button type="submit" class="w-full bg-gold-gradient text-charcoal py-4 rounded-lg font-bold uppercase tracking-widest text-sm shadow-lg hover:brightness-105 transition-all">
+                    Submit Quotation Request
+                </button>
+            </form>
+
+            <!-- Confirmation Message -->
+            <div id="formSuccess" class="hidden p-10 text-center space-y-4">
+                <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-3xl mx-auto">
+                    <i class="fas fa-check"></i>
+                </div>
+                <h3 class="font-serif text-2xl font-bold text-charcoal">Quotation Request Received</h3>
+                <p class="text-sm text-darkgrey max-w-md mx-auto">
+                    Thank you for contacting <strong>PKBA LTD</strong>. We have logged your project details and will reach out to you shortly. For urgent enquiries, call us on <a href="tel:+447587293676" class="text-amberaccent font-bold underline">+44 7587 293676</a>.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT US SECTION -->
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="text-center mb-14">
+            <span class="text-xs font-bold uppercase tracking-[0.25em] text-amberaccent">Direct Channels</span>
+            <h2 class="text-3xl sm:text-4xl font-serif font-bold text-charcoal mt-2">Contact Our Team</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <a href="tel:+447587293676" class="bg-white p-7 rounded-xl shadow-md border border-gray-100 hover:border-gold text-center group transition-all">
+                <div class="w-14 h-14 rounded-full bg-gold/15 text-gold group-hover:bg-gold group-hover:text-charcoal flex items-center justify-center text-2xl mx-auto mb-4 transition-colors">
+                    <i class="fas fa-phone-alt"></i>
+                </div>
+                <p class="text-xs text-gray-500 uppercase tracking-widest mb-1">Telephone</p>
+                <p class="text-base font-bold text-charcoal">+44 7587 293676</p>
+            </a>
+
+            <a href="mailto:bodduluripavankumar9@gmail.com" class="bg-white p-7 rounded-xl shadow-md border border-gray-100 hover:border-amberaccent text-center group transition-all">
+                <div class="w-14 h-14 rounded-full bg-amberaccent/15 text-amberaccent group-hover:bg-amberaccent group-hover:text-white flex items-center justify-center text-2xl mx-auto mb-4 transition-colors">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <p class="text-xs text-gray-500 uppercase tracking-widest mb-1">Email</p>
+                <p class="text-sm font-bold text-charcoal break-all">bodduluripavankumar9@gmail.com</p>
+            </a>
+
+            <a href="https://wa.me/447587293676?text=Hello%20PKBA%20LTD,%20I%20would%20like%20to%20enquire%20about%20your%20residential%20building%20services." target="_blank" rel="noopener noreferrer" class="bg-white p-7 rounded-xl shadow-md border border-gray-100 hover:border-[#25D366] text-center group transition-all">
+                <div class="w-14 h-14 rounded-full bg-[#25D366]/15 text-[#25D366] group-hover:bg-[#25D366] group-hover:text-white flex items-center justify-center text-2xl mx-auto mb-4 transition-colors">
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+                <p class="text-xs text-gray-500 uppercase tracking-widest mb-1">WhatsApp Chat</p>
+                <p class="text-base font-bold text-charcoal">Message Us Directly</p>
+            </a>
+
+            <div class="bg-white p-7 rounded-xl shadow-md border border-gray-100 text-center">
+                <div class="w-14 h-14 rounded-full bg-slateaccent/15 text-slateaccent flex items-center justify-center text-2xl mx-auto mb-4">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <p class="text-xs text-gray-500 uppercase tracking-widest mb-1">Location</p>
+                <p class="text-base font-bold text-charcoal">Luton, United Kingdom</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MULTI-COLUMN FOOTER WITH LOGO -->
+    <footer class="bg-charcoal text-lightgrey pt-16 pb-10 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+                <div class="lg:col-span-2 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <img src="logo.jpeg" alt="PKBA LTD Logo" class="h-16 w-auto object-contain rounded">
+                        <span class="text-2xl font-serif font-bold text-gold tracking-wider">PKBA <span class="text-white">LTD</span></span>
+                    </div>
+                    <p class="text-sm text-gray-400 max-w-md leading-relaxed">
+                        Residential Building Construction — dedicated to quality, attention to detail, and dependable workmanship in Luton, United Kingdom.
+                    </p>
+                    <p class="text-xs text-gray-400">
+                        Registered in England &amp; Wales • Company Number: <span class="text-white font-semibold">17594215</span>
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-white text-xs font-bold uppercase tracking-[0.2em] mb-5">Navigation</h3>
+                    <ul class="space-y-2.5 text-sm text-gray-400">
+                        <li><a href="#home" class="hover:text-gold transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-gold transition-colors">About Us</a></li>
+                        <li><a href="#engineering" class="hover:text-gold transition-colors">Engineering</a></li>
+                        <li><a href="#services" class="hover:text-gold transition-colors">Services</a></li>
+                        <li><a href="#projects" class="hover:text-gold transition-colors">Projects</a></li>
+                        <li><a href="#reviews" class="hover:text-gold transition-colors">Reviews</a></li>
+                        <li><a href="#contact" class="hover:text-gold transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-white text-xs font-bold uppercase tracking-[0.2em] mb-5">Get In Touch</h3>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li class="flex items-center gap-2"><i class="fas fa-map-pin text-gold"></i> Luton, United Kingdom</li>
+                        <li class="flex items-center gap-2"><i class="fas fa-phone text-gold"></i> <a href="tel:+447587293676" class="hover:text-gold">+44 7587 293676</a></li>
+                        <li class="flex items-center gap-2"><i class="fas fa-envelope text-gold"></i> <a href="mailto:bodduluripavankumar9@gmail.com" class="hover:text-gold break-all">bodduluripavankumar9@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+                <p>&copy; <span id="yearSpan"></span> PKBA LTD (Company No. 17594215). All rights reserved.</p>
+                <div class="flex flex-wrap gap-6">
+                    <button onclick="openLegalModal('privacy')" class="hover:text-gold transition-colors">Privacy Policy</button>
+                    <button onclick="openLegalModal('cookies')" class="hover:text-gold transition-colors">Cookie Policy</button>
+                    <button onclick="openLegalModal('terms')" class="hover:text-gold transition-colors">Terms &amp; Conditions</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP & CLICK-TO-CALL BUTTONS (BOTTOM LEFT) -->
+    <div class="fixed bottom-6 left-6 z-40 flex flex-col gap-3">
+        <a href="https://wa.me/447587293676?text=Hello%20PKBA%20LTD,%20I%20would%20like%20to%20enquire%20about%20your%20residential%20building%20services." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="bg-[#25D366] text-white rounded-full shadow-xl hover:scale-110 transition-transform text-2xl flex items-center justify-center w-13 h-13 p-3.5">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+447587293676" aria-label="Call PKBA LTD" class="bg-charcoal border border-gold/40 text-gold rounded-full shadow-xl hover:scale-110 transition-transform text-lg flex items-center justify-center w-13 h-13 p-3.5">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+    </div>
+
+    <!-- PKBA ASSISTANT CHATBOT (BOTTOM RIGHT) -->
+    <button onclick="toggleChat()" aria-label="Open PKBA Assistant Chat" class="fixed bottom-6 right-6 z-40 bg-gold-gradient text-charcoal rounded-full shadow-2xl hover:scale-105 transition-transform flex items-center gap-2.5 px-5 py-3.5 font-bold text-sm">
+        <i class="fas fa-comments text-xl"></i>
+        <span class="hidden sm:inline">PKBA Assistant</span>
+    </button>
+
+    <div id="chatWindow" class="hidden fixed bottom-24 right-4 sm:right-6 z-50 w-[92vw] sm:w-96 bg-white rounded-2xl shadow-2xl overflow-hidden border border-gray-200 flex flex-col h-[520px]">
+        <!-- Chat Header -->
+        <div class="bg-charcoal text-white p-4 flex justify-between items-center border-b-2 border-gold">
+            <div class="flex items-center gap-3">
+                <img src="logo.jpeg" alt="PKBA Assistant" class="w-9 h-9 rounded-full object-cover border border-gold">
+                <div>
+                    <h3 class="font-bold text-sm">PKBA Assistant</h3>
+                    <p class="text-[11px] text-emerald-400 flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400"></span> Online • Residential Enquiry Support
+                    </p>
+                </div>
+            </div>
+            <button onclick="toggleChat()" aria-label="Close Chat" class="text-gray-400 hover:text-gold text-lg p-1">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <!-- Chat Messages -->
+        <div id="chatMessages" class="flex-1 p-4 overflow-y-auto bg-lightgrey/70 flex flex-col gap-3">
+            <div class="flex justify-start">
+                <div class="p-3.5 rounded-2xl rounded-tl-none max-w-[85%] text-sm bg-white text-charcoal shadow-sm border border-gray-200 leading-relaxed">
+                    Hello! Welcome to <strong>PKBA LTD</strong>. How can we help with your building project today?
+                </div>
+            </div>
+
+            <!-- Suggested Quick Questions -->
+            <div id="quickPrompts" class="flex flex-wrap gap-1.5 mt-1">
+                <button onclick="sendQuickPrompt('I need a house construction quote.')" class="text-left text-xs bg-white hover:bg-gold hover:text-charcoal text-charcoal border border-gold/40 px-3 py-1.5 rounded-full transition-colors">
+                    1. I need a house construction quote.
+                </button>
+                <button onclick="sendQuickPrompt('I am interested in a house extension.')" class="text-left text-xs bg-white hover:bg-gold hover:text-charcoal text-charcoal border border-gold/40 px-3 py-1.5 rounded-full transition-colors">
+                    2. I am interested in a house extension.
+                </button>
+                <button onclick="sendQuickPrompt('I need home renovation work.')" class="text-left text-xs bg-white hover:bg-gold hover:text-charcoal text-charcoal border border-gold/40 px-3 py-1.5 rounded-full transition-colors">
+                    3. I need home renovation work.
+                </button>
+                <button onclick="sendQuickPrompt('I want to speak to your team.')" class="text-left text-xs bg-white hover:bg-gold hover:text-charcoal text-charcoal border border-gold/40 px-3 py-1.5 rounded-full transition-colors">
+                    4. I want to speak to your team.
+                </button>
+                <button onclick="sendQuickPrompt('I have a question about your services.')" class="text-left text-xs bg-white hover:bg-gold hover:text-charcoal text-charcoal border border-gold/40 px-3 py-1.5 rounded-full transition-colors">
+                    5. I have a question about your services.
+                </button>
+            </div>
+        </div>
+
+        <!-- Chat Input -->
+        <div class="p-3 bg-white border-t border-gray-200 flex gap-2">
+            <input type="text" id="chatInput" onkeypress="handleChatEnter(event)" placeholder="Ask about quotes, extensions, or contact..." class="flex-1 bg-lightgrey rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:ring-1 focus:ring-gold">
+            <button onclick="sendMessage()" aria-label="Send Message" class="bg-gold-gradient text-charcoal rounded-lg w-10 h-10 flex items-center justify-center hover:brightness-105 transition-all">
+                <i class="fas fa-paper-plane text-sm"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- LEGAL MODAL (Privacy, Cookies, Terms) -->
+    <div id="legalModal" class="hidden fixed inset-0 z-50 bg-charcoal/85 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeLegalModal()">
+        <div class="bg-white max-w-2xl w-full rounded-2xl p-6 sm:p-8 shadow-2xl max-h-[80vh] overflow-y-auto" onclick="event.stopPropagation()">
+            <div class="flex justify-between items-center border-b pb-4 mb-4">
+                <h3 id="legalTitle" class="font-serif text-2xl font-bold text-charcoal"></h3>
+                <button onclick="closeLegalModal()" class="text-gray-500 hover:text-charcoal text-xl"><i class="fas fa-times"></i></button>
+            </div>
+            <div id="legalBody" class="text-sm text-darkgrey space-y-3 leading-relaxed"></div>
+        </div>
+    </div>
+
+    <!-- GDPR COOKIE CONSENT BANNER -->
+    <div id="cookieBanner" class="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 w-[94%] max-w-3xl glass-dark text-white p-4 sm:p-5 rounded-xl shadow-2xl flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-xs text-gray-200 leading-relaxed">
+            We use essential cookies to ensure this website functions smoothly and securely. Read our <button onclick="openLegalModal('cookies')" class="text-gold underline">Cookie Policy</button>.
+        </p>
+        <div class="flex gap-2 shrink-0">
+            <button onclick="dismissCookies()" class="px-4 py-2 rounded-lg border border-white/25 text-xs font-semibold hover:bg-white/10">Essential Only</button>
+            <button onclick="dismissCookies()" class="px-4 py-2 rounded-lg bg-gold text-charcoal text-xs font-bold hover:brightness-110">Accept</button>
+        </div>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize Scroll Animations
+        AOS.init({ duration: 750, once: true, offset: 60 });
+        document.getElementById('yearSpan').textContent = new Date().getFullYear();
+
+        // Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // --- HERO SLIDESHOW (5 Pure Images, 3-Second Auto Cycle, No Color Overlay) ---
+        const heroSlidesData = [
+            {
+                url: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1920&q=85",
+                caption: "01 / 05 — Luxury Modern Residential Exterior"
+            },
+            {
+                url: "images (3).jpg",
+                caption: "02 / 05 — Residential House Construction & Extension"
+            },
+            {
+                url: "images (5).jpg",
+                caption: "03 / 05 — Modern Home Extension & Glazed Living Space"
+            },
+            {
+                url: "https://images.unsplash.com/photo-1556912173-3bb406ef7e77?auto=format&fit=crop&w=1920&q=85",
+                caption: "04 / 05 — Premium Kitchen & Interior Renovation"
+            },
+            {
+                url: "images (4).jpg",
+                caption: "05 / 05 — Engineering Planning & Residential Construction"
+            }
+        ];
+
+        let currentSlide = 0;
+        let slideInterval;
+        const sliderDiv = document.getElementById('slider');
+        const dotsDiv = document.getElementById('slideDots');
+        const captionEl = document.getElementById('slideCaption');
+
+        heroSlidesData.forEach((item, index) => {
+            const slide = document.createElement('div');
+            slide.className = `hero-slide absolute inset-0 bg-cover bg-center ${index === 0 ? 'active opacity-100' : 'opacity-0'}`;
+            slide.style.backgroundImage = `url('${item.url}')`;
+            sliderDiv.appendChild(slide);
+
+            const dot = document.createElement('button');
+            dot.setAttribute('aria-label', `Go to slide ${index + 1}`);
+            dot.className = `h-2.5 rounded-full transition-all ${index === 0 ? 'w-8 bg-gold' : 'w-2.5 bg-white/70 hover:bg-white'}`;
+            dot.onclick = () => goToSlide(index);
+            dotsDiv.appendChild(dot);
+        });
+
+        const slides = document.querySelectorAll('.hero-slide');
+        const dots = dotsDiv.querySelectorAll('button');
+
+        function goToSlide(index) {
+            currentSlide = (index + heroSlidesData.length) % heroSlidesData.length;
+            slides.forEach((s, i) => {
+                if (i === currentSlide) {
+                    s.classList.add('active', 'opacity-100');
+                    s.classList.remove('opacity-0');
+                } else {
+                    s.classList.remove('active', 'opacity-100');
+                    s.classList.add('opacity-0');
+                }
+            });
+            dots.forEach((d, i) => {
+                d.className = `h-2.5 rounded-full transition-all ${i === currentSlide ? 'w-8 bg-gold' : 'w-2.5 bg-white/70 hover:bg-white'}`;
+            });
+            captionEl.textContent = heroSlidesData[currentSlide].caption;
+        }
+
+        function nextSlide() { goToSlide(currentSlide + 1); }
+        function prevSlide() { goToSlide(currentSlide - 1); }
+
+        function startSlideshow() {
+            clearInterval(slideInterval);
+            slideInterval = setInterval(nextSlide, 3000);
+        }
+
+        startSlideshow();
+
+        // Pause on hover & tab inactivity
+        const heroSection = document.getElementById('home');
+        heroSection.addEventListener('mouseenter', () => clearInterval(slideInterval));
+        heroSection.addEventListener('mouseleave', startSlideshow);
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) clearInterval(slideInterval);
+            else startSlideshow();
+        });
+
+        // Touch swipe support for mobile
+        let touchStartX = 0;
+        heroSection.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].screenX; }, { passive: true });
+        heroSection.addEventListener('touchend', e => {
+            const diff = e.changedTouches[0].screenX - touchStartX;
+            if (Math.abs(diff) > 45) diff < 0 ? nextSlide() : prevSlide();
+        }, { passive: true });
+
+        // --- PROJECT FILTER & LIGHTBOX ---
+        function filterProjects(category, btnEl) {
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('bg-charcoal', 'text-gold');
+                btn.classList.add('bg-white', 'text-charcoal');
+            });
+            btnEl.classList.remove('bg-white', 'text-charcoal');
+            btnEl.classList.add('bg-charcoal', 'text-gold');
+
+            document.querySelectorAll('.project-card').forEach(card => {
+                card.style.display = (category === 'all' || card.dataset.category === category) ? 'block' : 'none';
+            });
+        }
+
+        function openLightbox(src, title, desc) {
+            document.getElementById('lightboxImg').src = src;
+            document.getElementById('lightboxTitle').textContent = title;
+            document.getElementById('lightboxDesc').textContent = desc;
+            document.getElementById('lightboxModal').classList.remove('hidden');
+        }
+        function closeLightbox() {
+            document.getElementById('lightboxModal').classList.add('hidden');
+        }
+
+        // --- REVIEWS STAR SELECTOR & SUBMISSION ---
+        const starBtns = document.querySelectorAll('.star-btn');
+        const ratingInput = document.getElementById('ratingValue');
+
+        function highlightStars(count) {
+            starBtns.forEach((btn, idx) => {
+                btn.classList.toggle('text-gold', idx < count);
+                btn.classList.toggle('text-gray-300', idx >= count);
+            });
+        }
+        highlightStars(5);
+
+        starBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const val = parseInt(btn.dataset.star, 10);
+                ratingInput.value = val;
+                highlightStars(val);
+            });
+        });
+
+        document.getElementById('reviewForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = escapeHTML(document.getElementById('reviewerName').value.trim());
+            const area = escapeHTML(document.getElementById('reviewArea').value.trim());
+            const text = escapeHTML(document.getElementById('reviewText').value.trim());
+            const stars = parseInt(ratingInput.value, 10) || 5;
+
+            if (!name || !area || !text) return;
+
+            document.getElementById('emptyReviewsPlaceholder')?.remove();
+            const starsHtml = '<i class="fas fa-star text-gold"></i>'.repeat(stars);
+
+            const reviewCard = document.createElement('div');
+            reviewCard.className = 'glass-dark p-6 rounded-2xl border border-gold/30 space-y-2';
+            reviewCard.innerHTML = `
+                <div class="flex justify-between items-center">
+                    <div>
+                        <p class="font-bold text-white text-base">${name}</p>
+                        <p class="text-xs text-gold">${area}</p>
+                    </div>
+                    <div class="text-sm flex gap-1">${starsHtml}</div>
+                </div>
+                <p class="text-sm text-gray-200 leading-relaxed pt-2">"${text}"</p>
+                <p class="text-[11px] text-emerald-400 pt-1"><i class="fas fa-clock mr-1"></i> Submitted • Pending Owner Verification</p>
+            `;
+            document.getElementById('reviewsList').prepend(reviewCard);
+            this.reset();
+            ratingInput.value = 5;
+            highlightStars(5);
+        });
+
+        // --- FILE UPLOAD DISPLAY & FORM SUBMISSION ---
+        function updateFileName(input) {
+            const label = document.getElementById('fileNameDisplay');
+            label.innerHTML = input.files.length > 0
+                ? `<span class="text-emerald-700 font-semibold"><i class="fas fa-check-circle mr-1"></i> Attached: ${input.files[0].name}</span>`
+                : `<span class="font-semibold">Click to upload</span> drawings or photos (PDF, JPG, PNG)`;
+        }
+
+        document.getElementById('quoteForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.classList.add('hidden');
+            document.getElementById('formSuccess').classList.remove('hidden');
+        });
+
+        // --- PKBA ASSISTANT CHATBOT ---
+        function toggleChat() {
+            document.getElementById('chatWindow').classList.toggle('hidden');
+        }
+        function handleChatEnter(e) {
+            if (e.key === 'Enter') sendMessage();
+        }
+        function sendQuickPrompt(text) {
+            document.getElementById('chatInput').value = text;
+            sendMessage();
+        }
+        function escapeHTML(str) {
+            return str.replace(/[&<>"']/g, m => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[m]));
+        }
+
+        function sendMessage() {
+            const input = document.getElementById('chatInput');
+            const message = input.value.trim();
+            if (!message) return;
+
+            const messagesDiv = document.getElementById('chatMessages');
+            messagesDiv.innerHTML += `
+                <div class="flex justify-end">
+                    <div class="p-3 rounded-2xl rounded-tr-none max-w-[82%] text-sm bg-charcoal text-white shadow-sm">
+                        ${escapeHTML(message)}
+                    </div>
+                </div>
+            `;
+            input.value = '';
+            messagesDiv.scrollTop = messagesDiv.scrollHeight;
+
+            const typingId = 'typing-' + Date.now();
+            messagesDiv.innerHTML += `
+                <div id="${typingId}" class="flex justify-start">
+                    <div class="px-4 py-3 rounded-2xl bg-white border border-gray-200 flex gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-gold typing-dot"></span>
+                        <span class="w-2 h-2 rounded-full bg-gold typing-dot"></span>
+                        <span class="w-2 h-2 rounded-full bg-gold typing-dot"></span>
+                    </div>
+                </div>
+            `;
+            messagesDiv.scrollTop = messagesDiv.scrollHeight;
+
+            setTimeout(() => {
+                document.getElementById(typingId)?.remove();
+                const q = message.toLowerCase();
+                let reply = "Thank you for reaching out to <strong>PKBA LTD</strong> (Luton, UK). We cannot provide binding pricing via chat, as every project is assessed individually. Please <a href='#quote' onclick='toggleChat()' class='text-amberaccent font-bold underline'>request a free quote</a> or call us directly on <a href='tel:+447587293676' class='font-bold underline'>+44 7587 293676</a>.";
+
+                if (q.includes('quote') || q.includes('price') || q.includes('cost')) {
+                    reply = "We would be happy to prepare a tailored quotation for your residential build. Please share your postcode and project details in our <a href='#quote' onclick='toggleChat()' class='text-amberaccent font-bold underline'>Free Quote Form</a>, or call <strong>+44 7587 293676</strong>.";
+                } else if (q.includes('extension')) {
+                    reply = "We handle domestic house extensions in Luton and surrounding areas. Please use our <a href='#quote' onclick='toggleChat()' class='text-amberaccent font-bold underline'>Quotation Form</a> to share your postcode and extension ideas so our team can review them.";
+                } else if (q.includes('renovation') || q.includes('refurb')) {
+                    reply = "We welcome enquiries for home renovations and interior refurbishments subject to project consultation. Let us know your property postcode and scope via our <a href='#quote' onclick='toggleChat()' class='text-amberaccent font-bold underline'>Quote Form</a>.";
+                } else if (q.includes('speak') || q.includes('team') || q.includes('call') || q.includes('contact')) {
+                    reply = "You can reach our team directly by telephone on <a href='tel:+447587293676' class='font-bold text-amberaccent underline'>+44 7587 293676</a>, via <a href='https://wa.me/447587293676' target='_blank' class='font-bold text-emerald-700 underline'>WhatsApp</a>, or by emailing <a href='mailto:bodduluripavankumar9@gmail.com' class='underline'>bodduluripavankumar9@gmail.com</a>.";
+                } else if (q.includes('service')) {
+                    reply = "<strong>PKBA LTD</strong> (Company No. 17594215) specialises in the construction of domestic buildings (SIC 41202), including new residential builds, engineering planning, and house extensions.";
+                }
+
+                messagesDiv.innerHTML += `
+                    <div class="flex justify-start">
+                        <div class="p-3.5 rounded-2xl rounded-tl-none max-w-[85%] text-sm bg-white text-charcoal shadow-sm border border-gray-200 leading-relaxed">
+                            ${reply}
+                        </div>
+                    </div>
+                `;
+                messagesDiv.scrollTop = messagesDiv.scrollHeight;
+            }, 700);
+        }
+
+        // --- LEGAL MODALS & COOKIE BANNER ---
+        const legalContent = {
+            privacy: {
+                title: "Privacy Policy — PKBA LTD",
+                body: "<p><strong>PKBA LTD</strong> (Company Number: 17594215) respects your privacy and handles personal data in compliance with UK GDPR and the Data Protection Act 2018.</p><p><strong>Information We Collect:</strong> When you submit a quotation or contact form, we collect your name, email address, telephone number, project postcode, and project details solely to respond to your enquiry and prepare a residential building quotation.</p><p><strong>Contact:</strong> For data enquiries, email <a href='mailto:bodduluripavankumar9@gmail.com' class='underline text-amberaccent'>bodduluripavankumar9@gmail.com</a>.</p>"
+            },
+            cookies: {
+                title: "Cookie Policy",
+                body: "<p>This website uses strictly necessary local storage/cookies to remember your cookie consent preference and ensure reliable navigation performance. No third-party advertising trackers are used.</p>"
+            },
+            terms: {
+                title: "Terms & Conditions",
+                body: "<p>All website content, sample architectural photography, and general service descriptions provided by <strong>PKBA LTD</strong> (Company No. 17594215) are for informational purposes only and do not constitute a binding construction offer. Formal quotations are issued in writing following project review.</p>"
+            }
+        };
+
+        function openLegalModal(type) {
+            document.getElementById('legalTitle').textContent = legalContent[type].title;
+            document.getElementById('legalBody').innerHTML = legalContent[type].body;
+            document.getElementById('legalModal').classList.remove('hidden');
+        }
+        function closeLegalModal() {
+            document.getElementById('legalModal').classList.add('hidden');
+        }
+        function dismissCookies() {
+            document.getElementById('cookieBanner').classList.add('hidden');
+            localStorage.setItem('pkba_cookies_accepted', 'true');
+        }
+        if (localStorage.getItem('pkba_cookies_accepted')) {
+            document.getElementById('cookieBanner').classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
